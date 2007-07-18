@@ -38,7 +38,7 @@ RSC=rc.exe
 # PROP BASE Target_Dir ""
 # PROP Use_MFC 2
 # PROP Use_Debug_Libraries 0
-# PROP Output_Dir "bin.rel"
+# PROP Output_Dir "."
 # PROP Intermediate_Dir "tess.Release"
 # PROP Ignore_Export_Lib 0
 # PROP Target_Dir ""
@@ -410,6 +410,11 @@ SOURCE=.\ccutil\tessopt.cpp
 # Begin Source File
 
 SOURCE=.\ccutil\tprintf.cpp
+# End Source File
+# Begin Source File
+
+SOURCE=.\ccutil\unichar.cpp
+# SUBTRACT CPP /YX /Yc /Yu
 # End Source File
 # Begin Source File
 
@@ -1290,10 +1295,6 @@ SOURCE=.\ccstruct\statistc.h
 # Begin Source File
 
 SOURCE=.\ccstruct\stepblob.h
-# End Source File
-# Begin Source File
-
-SOURCE=.\ccstruct\tessclas.h
 # End Source File
 # Begin Source File
 
