@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tesseract 3.00\n"
 "Report-Msgid-Bugs-To: joregan@gmail.com\n"
-"POT-Creation-Date: 2010-07-19 02:54+0100\n"
+"POT-Creation-Date: 2010-07-19 03:05+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,16 +26,15 @@ msgid "Error: -l must be arg3, not %d\n"
 msgstr ""
 
 #: api/tesseractmain.cpp:221
-#, c-format
-msgid "Tesseract Open Source OCR Engine %s\n"
+msgid "Tesseract Open Source OCR Engine"
 msgstr ""
 
 #: api/tesseractmain.cpp:223
-msgid "with Leptonica"
+msgid " with Leptonica\n"
 msgstr ""
 
 #: api/tesseractmain.cpp:225
-msgid "with LibTiff"
+msgid " with LibTiff\n"
 msgstr ""
 
 #: api/tesseractmain.cpp:237
@@ -68,12 +67,7 @@ msgstr ""
 msgid "Page %d : %s\n"
 msgstr ""
 
-#: api/tesseractmain.cpp:321
-#, c-format
-msgid "Read of file %s failed\n"
-msgstr ""
-
-#: api/tesseractmain.cpp:349
+#: api/tesseractmain.cpp:321 api/tesseractmain.cpp:349
 #, c-format
 msgid "Read of file %s failed.\n"
 msgstr ""
