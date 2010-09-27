@@ -24,6 +24,7 @@
 #include "bbuffer.h"
 #include "bmf.h"
 #include "ccbord.h"
+#include "dewarp.h"
 #include "gplot.h"
 #include "heap.h"
 #include "jbclass.h"
@@ -32,6 +33,7 @@
 #include "pix.h"
 #include "ptra.h"
 #include "queue.h"
+#include "regutils.h"
 #include "stack.h"
 #include "watershed.h"
 
