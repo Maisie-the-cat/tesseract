@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="Windows-1252"?>
 <VisualStudioProject
 	ProjectType="Visual C++"
-	Version="9.00"
+	Version="9,00"
 	Name="tesseract"
 	ProjectGUID="{47519557-3296-407A-BE51-8175C77B0868}"
 	RootNamespace="tesseract"
@@ -18,7 +18,7 @@
 	<Configurations>
 		<Configuration
 			Name="Release|Win32"
-			OutputDirectory=".\."
+			OutputDirectory="..\."
 			IntermediateDirectory=".\tess.Release"
 			ConfigurationType="1"
 			InheritedPropertySheets="$(VCInstallDir)VCProjectDefaults\UpgradeFromVC60.vsprops"
@@ -52,7 +52,7 @@
 				Name="VCCLCompilerTool"
 				Optimization="2"
 				InlineFunctionExpansion="1"
-				AdditionalIncludeDirectories="api,ccmain,ccutil,ccstruct,classify,cutil,dict,display,image,textord,viewer,wordrec,pageseg,.,include"
+				AdditionalIncludeDirectories="..\api,..\ccmain,..\ccutil,..\ccstruct,..\classify,..\cutil,..\dict,..\display,..\image,..\textord,..\viewer,..\wordrec,..\pageseg,.,include,include\leptonica"
 				PreprocessorDefinitions="NDEBUG;WIN32;_WINDOWS;__MSW32__;_CRT_SECURE_NO_WARNINGS;HAVE_LIBLEPT;LEPTONLIB_IMPORTS"
 				StringPooling="true"
 				RuntimeLibrary="2"
@@ -81,7 +81,8 @@
 				Name="VCLinkerTool"
 				AdditionalOptions="/NODEFAULTLIB:library"
 				AdditionalDependencies="ws2_32.lib user32.lib lib\leptonlib.lib"
-				OutputFile="tesseract.exe"
+				OutputFile="..\tesseract.exe"
+				Version="3.00"
 				LinkIncremental="1"
 				SuppressStartupBanner="true"
 				ProgramDatabaseFile=".\./tesseract.pdb"
@@ -148,7 +149,7 @@
 			<Tool
 				Name="VCCLCompilerTool"
 				Optimization="0"
-				AdditionalIncludeDirectories="api,ccmain,ccutil,ccstruct,classify,cutil,dict,display,image,textord,viewer,wordrec,pageseg,.,include"
+				AdditionalIncludeDirectories="..\api,..\ccmain,..\ccutil,..\ccstruct,..\classify,..\cutil,..\dict,..\display,..\image,..\textord,..\viewer,..\wordrec,..\pageseg,.,include,include\leptonica"
 				PreprocessorDefinitions="_DEBUG;WIN32;_WINDOWS;__MSW32__;_CRT_SECURE_NO_WARNINGS;HAVE_LIBLEPT;LEPTONLIB_IMPORTS"
 				MinimalRebuild="true"
 				BasicRuntimeChecks="3"
@@ -177,7 +178,7 @@
 			<Tool
 				Name="VCLinkerTool"
 				AdditionalDependencies="ws2_32.lib user32.lib lib\leptonlibd.lib"
-				OutputFile=".\bin.dbg/tesseract.exe"
+				OutputFile="../bin.dbg/tesseract.exe"
 				LinkIncremental="2"
 				SuppressStartupBanner="true"
 				GenerateDebugInformation="true"
@@ -220,7 +221,7 @@
 			Filter="cpp;c;cxx;rc;def;r;odl;idl;hpj;bat"
 			>
 			<File
-				RelativePath=".\api\baseapi.cpp"
+				RelativePath="..\api\baseapi.cpp"
 				>
 				<FileConfiguration
 					Name="Release|Win32"
@@ -240,7 +241,7 @@
 				</FileConfiguration>
 			</File>
 			<File
-				RelativePath=".\api\tesseractmain.cpp"
+				RelativePath="..\api\tesseractmain.cpp"
 				>
 			</File>
 		</Filter>
@@ -249,11 +250,11 @@
 			Filter="h;hpp;hxx;hm;inl"
 			>
 			<File
-				RelativePath=".\api\baseapi.h"
+				RelativePath="..\api\baseapi.h"
 				>
 			</File>
 			<File
-				RelativePath=".\api\tesseractmain.h"
+				RelativePath="..\api\tesseractmain.h"
 				>
 			</File>
 		</Filter>
