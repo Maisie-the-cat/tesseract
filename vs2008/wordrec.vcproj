@@ -292,10 +292,6 @@
 				>
 			</File>
 			<File
-				RelativePath="..\wordrec\tally.cpp"
-				>
-			</File>
-			<File
 				RelativePath="..\wordrec\tface.cpp"
 				>
 			</File>
@@ -370,10 +366,6 @@
 				>
 			</File>
 			<File
-				RelativePath="..\wordrec\pieces.h"
-				>
-			</File>
-			<File
 				RelativePath="..\wordrec\plotedges.h"
 				>
 			</File>
@@ -383,10 +375,6 @@
 			</File>
 			<File
 				RelativePath="..\wordrec\render.h"
-				>
-			</File>
-			<File
-				RelativePath="..\wordrec\tally.h"
 				>
 			</File>
 			<File
