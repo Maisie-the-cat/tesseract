@@ -1,6 +1,6 @@
 #!/bin/bash
 # File:        runalltests.sh
-# Description: Script to run a set of UNLV test sets.
+# Description: Script to run a set of UNLV test sets for English.
 # Author:      Ray Smith
 # Created:     Thu Jun 14 08:21:01 PDT 2007
 #
@@ -15,9 +15,9 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-if [ $# -ne 4 ]
+if [ $# -ne 3 ]
 then
-   echo "Usage:$0 unlv-data-dir version-id tessdata-dir lang "
+   echo "Usage:$0 unlv-data-dir version-id tessdata-dir"
    exit 1
 fi
 if [ ! -d src/api ]
@@ -31,7 +31,6 @@ then
   exit 1
 fi
 tessdata=$3
-lang=$4
 
 #deltapc new old calculates the %change from old to new
 deltapc() {
@@ -62,19 +61,8 @@ then
 fi
 rdir=unlvtests/reports
 
-if [ "$lang" = "eng" ]
-then
-    testsets="bus.3B doe3.3B mag.3B news.3B"
-    #testsets="bus.3B"
-else
-    if [ "$lang" = "spa" ]
-    then
-        testsets="spn.3B"
-    else
-        echo "Language has to be eng or spa"
-        exit 1
-    fi
-fi
+testsets="bus.3B doe3.3B mag.3B news.3B"
+#testsets="bus.3B"
 
 totalerrs=0
 totalwerrs=0
@@ -87,7 +75,7 @@ do
     if [ -r "$imdir/$set/pages" ]
     then
 	# Run tesseract on all the pages.
-	$bindir/runtestset.sh "$imdir/$set/pages" "$tessdata" "$lang"
+	$bindir/runtestset.sh "$imdir/$set/pages" "$tessdata" "eng"
 	# Count the errors on all the pages.
 	$bindir/counttestset.sh "$imdir/$set/pages"
 	# Get the old character word and nonstop word errors.
